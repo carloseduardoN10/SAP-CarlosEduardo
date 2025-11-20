@@ -1,0 +1,25 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "Gregory",
+      "email": "gregory@gmail.com",
+      "senha": "5",
+      "tipo": "Administrador"
+    },
+    {
+      "id": "2",
+      "nome": "Cristiano",
+      "email": "cristiano@gmail.com",
+      "senha": "7",
+      "tipo": "Veterinário"
+    },
+    {
+      "id": "4",
+      "nome": "Goku",
+      "email": "goku@gmail.com",
+      "senha": "gg123",
+      "tipo": "Recepcionista"
+    }
+  ]
+}
